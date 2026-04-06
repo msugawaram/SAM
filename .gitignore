@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# データファイル（コメントデータ・分析結果）
+*.csv
+*.txt
+
+# 環境変数・シークレット
+.env
+*.env
+
+# IDE・OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
